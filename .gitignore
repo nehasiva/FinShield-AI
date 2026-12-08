@@ -1,0 +1,21 @@
+
+# Virtual environment
+venv/
+__pycache__/
+*.py[cod]
+
+# Raw and processed datasets
+data/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment variables and secrets
+.env
+
+# Temporary files
+*.log
